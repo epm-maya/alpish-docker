@@ -3,7 +3,7 @@ set -eux
 
 DOCKERVER='29.10.1'
 BUILDXVER='0.39.1'
-COMPOSEVER='5.8.0'
+COMPOSEVER='5.8.1'
 
 echo "get (docker-${DOCKERVER})"
 
